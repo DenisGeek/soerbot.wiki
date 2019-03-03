@@ -56,6 +56,7 @@ xdebug.remote_port = 9000
 </code></pre>
 <ol start="9">
 <li>Add <code>c:\php</code> to your PATH environment variable</li>
+win+r => cmd => <code>SET PATH=%PATH%;c:\php</code>
 <li>Add key: <code>XDEBUG_CONFIG</code> with value: <code>idekey=VSCODE</code> to your System Variables</li>
 </ol>
 <h1>
