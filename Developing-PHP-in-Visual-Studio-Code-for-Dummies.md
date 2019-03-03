@@ -68,7 +68,6 @@ win+r => sysdm.cpl => Advanced => Environment Variables => New...
 <li>Learn <code>CTRL</code>+<code>SHIFT</code>+<code>P</code> to run any command (aka Command Palette)</li>
 <li>Use the Command Palette shortcut and search for "Inst Ext"</li>
 <li>Install Composer into your OS from <a href="https://getcomposer.org/doc/00-intro.md#installation-windows" rel="nofollow">https://getcomposer.org/doc/00-intro.md#installation-windows</a>
-or see <a href="https://getcomposer.org/doc/00-intro.md#installation-windows" rel="nofollow">https://getcomposer.org/doc/00-intro.md#installation-windows</a>
 
 </li>
 </ol>
