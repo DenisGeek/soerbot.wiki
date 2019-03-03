@@ -41,8 +41,8 @@ extension=openssl
 <li>Adjust <code>c:\php\php.ini</code>
 The XDebug section can look like this:</li>
 </ol>
-<pre><code>[XDebug]
-zend_extension = php_xdebug-2.5.4-7.1-vc14-nts-x86_64
+<pre><code>[XDebug]         
+zend_extension = php_xdebug-XXXXXXXXXXXXXX-vc14-nts-x86_64.dll
 xdebug.default_enable = 1
 xdebug.scream = 1
 xdebug.coverage_enable = 1
