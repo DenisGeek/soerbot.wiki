@@ -15,6 +15,9 @@ Create file with .puml extension, for show diagram pres Alt+D
     * http://plantuml.com/en/guide
     * http://plantuml.com/ru/guide
 
+See also:
+* UML Made Easy with PlantUML & VS Code https://www.codeproject.com/Articles/1278703/UML-Made-Easy-with-PlantUML-VS-Code
+
 Aditional
 * PHP UML Generator https://stackoverflow.com/questions/393603/php-uml-generator
 * PlantUML to PHP Generator
