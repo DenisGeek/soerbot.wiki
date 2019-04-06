@@ -8,8 +8,12 @@ PlantUML we use a pseudo-programming language to generate diagrams. This code fi
 
 Create file with .puml extension, for show diagram pres Alt+D
 * examples:
-  * Use class diagram: http://plantuml.com/ru/class-diagram
-  * Full : http://plantuml.com/ru/guide
+  * Use class diagram:
+    * http://plantuml.com/en/class-diagram 
+    * http://plantuml.com/ru/class-diagram
+  * Full:
+    * http://plantuml.com/en/guide
+    * http://plantuml.com/ru/guide
 
 Aditional
 * PHP UML Generator https://stackoverflow.com/questions/393603/php-uml-generator
